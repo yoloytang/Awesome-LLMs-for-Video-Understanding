@@ -160,6 +160,7 @@ If you find our survey useful for your research, please cite the following paper
 
 | Title                                                        |        Model        |  Date   |                             Code                             | Venue |
 | :----------------------------------------------------------- | :-----------------: | :-----: | :----------------------------------------------------------: | :---: |
+| [**StreamMind: Dynamic Streaming Cognition for Online Video Understanding**](https://openreview.net/pdf?id=bXFMwP5xIt) | StreamMind | 12/2026 | - | NeurIPS 2026 |
 | [**TLive-Omni: An Omni-Modal Understanding Model for E-Commerce Live Streaming**](https://arxiv.org/abs/2608.20958) | TLive-Omni | 08/2026 | [code](https://github.com/TaoLiveAIGC/TLive-Omni) | arXiv |
 | [**AuroraCap: Efficient, Performant Video Detailed Captioning and a New Benchmark**](https://arxiv.org/abs/2410.03051) |   AuroraCap   | 10/2024 |      [project page](https://rese1f.github.io/aurora-web/)       | arXiv |
 | [**Artemis towards referential understanding in complex videos**](https://arxiv.org/abs/2406.00258) |   Artemis   | 06/2024 |      [code](https://github.com/qiujihao19/Artemis)       | arXiv |
@@ -351,6 +352,7 @@ If you find our survey useful for your research, please cite the following paper
 | [**Temporal-Oriented Recipe for Transferring Large Vision-Language Model to Video Understanding**](https://arxiv.org/abs/2505.12605)|     Temporal Recipe     | 05/2025 |  [code](https://github.com/nguyentthong/temporal_recipe)   | arXiv |
 | [**Watch Before You Answer: Learning from Visually Grounded Post-Training**](https://arxiv.org/abs/2604.05117) | VidGround | 04/2026 | [code](https://github.com/reacher-z/vidground) | arXiv |
 | [**Spatial-Interactor: Learning Spatial Reasoning through Interaction with the Observable Physical World**](https://arxiv.org/abs/2609.23038) | Spatial-Interactor | 09/2026 | [code](https://github.com/ZJU-OmniAI/Spatial-Interactor) | arXiv |
+| [**StreamMind: Dynamic Streaming Cognition for Online Video Understanding**](https://openreview.net/pdf?id=bXFMwP5xIt) | StreamMind | 12/2026 | - | NeurIPS 2026 |
 
 
 ##### Fine-tuning with Insertive Adapters
