@@ -470,6 +470,7 @@ If you find our survey useful for your research, please cite the following paper
 
 | Title                                                        |  Date   |                            Code                            |              Venue               |
 | :----------------------------------------------------------- | :-----: | :--------------------------------------------------------: | :------------------------------: |
+| [**SocialOmni: Benchmarking Audio-Visual Social Interactivity in Omni Models**](https://arxiv.org/abs/2603.16859v4) | 03/2026 | [code](https://github.com/MAC-AutoML/SocialOmni) | AAAI 2027 |
 | [**LVBench: An Extreme Long Video Understanding Benchmark**](https://arxiv.org/abs/2406.08035) | 06/2024 |    [code](https://github.com/THUDM/LVBench)    |                -                 |
 | [**Video-Bench: A Comprehensive Benchmark and Toolkit for Evaluating Video-based Large Language Models**](https://arxiv.org/abs/2311.16103) | 11/2023 |    [code](https://github.com/PKU-YuanGroup/Video-Bench)    |                -                 |
 | [**Perception Test: A Diagnostic Benchmark for Multimodal Video Models**](https://arxiv.org/abs/2305.13786) | 05/2023 | [code](https://github.com/google-deepmind/perception_test) | NeurIPS 2023, ICCV 2023 Workshop |
