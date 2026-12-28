@@ -312,6 +312,7 @@ If you find our survey useful for your research, please cite the following paper
 | [**Ego-R1: Chain-of-Tool-Thought for Ultra-Long Egocentric Video Reasoning**](https://arxiv.org/pdf/2506.13654) [![Star](https://img.shields.io/github/stars/egolife-ai/Ego-R1.svg?style=social&label=Star)](https://github.com/egolife-ai/Ego-R1) |   Ego-R1 Agent   | 06/2025 |      [code](https://github.com/egolife-ai/Ego-R1)       | arXiv |
 | [**Video-o3: Native Interleaved Clue Seeking for Long Video Multi-Hop Reasoning**](https://arxiv.org/abs/2601.23224) | Video-o3 | 01/2026 | [code](https://github.com/MCG-NJU/Video-o3) | ICML 2026 |
 | [**Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory**](https://arxiv.org/abs/2607.05511) | Light-Omni | 07/2026 | [code](https://github.com/Clare-Nie/Light-Omni) | IEEE TMM |
+| [**Programmatic Multimodal Memory: Learning to Read Long Videos with Code**](https://arxiv.org/abs/2611.41408) | PMM | 11/2026 | [code](https://github.com/Shadow-Weave/PMM) | arXiv |
 
 
 #### 🎥 Vid-LLM Pretraining
