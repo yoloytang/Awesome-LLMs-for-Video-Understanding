@@ -313,6 +313,7 @@ If you find our survey useful for your research, please cite the following paper
 | [**Video-o3: Native Interleaved Clue Seeking for Long Video Multi-Hop Reasoning**](https://arxiv.org/abs/2601.23224) | Video-o3 | 01/2026 | [code](https://github.com/MCG-NJU/Video-o3) | ICML 2026 |
 | [**Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory**](https://arxiv.org/abs/2607.05511) | Light-Omni | 07/2026 | [code](https://github.com/Clare-Nie/Light-Omni) | IEEE TMM |
 | [**MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning**](https://arxiv.org/abs/2608.14015) | MedClaw | 08/2026 | [project page](https://fyycs.github.io/medclaw/) | arXiv |
+| [**Programmatic Multimodal Memory: Learning to Read Long Videos with Code**](https://arxiv.org/abs/2611.41408) | PMM | 11/2026 | [code](https://github.com/Shadow-Weave/PMM) | arXiv |
 
 
 #### 🎥 Vid-LLM Pretraining
@@ -488,6 +489,7 @@ If you find our survey useful for your research, please cite the following paper
 | [**OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs**](https://arxiv.org/abs/2510.10689) |   OmniVideoBench   | 10/2025 | [code](https://github.com/NJU-LINK/OmniVideoBench) | arXiv |
 | [**IF-VidCap: Can Video Caption Models Follow Instructions?**](https://arxiv.org/abs/2510.18726) |   IF-VidCap   | 10/2025 | [code](https://github.com/NJU-LINK/IF-VidCap) | arXiv |
 | [**GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents**](https://arxiv.org/abs/2603.24329) |   GameplayQA   | 03/2026 | [code](https://github.com/HATS-ICT/GameplayQA) [project page](https://hats-ict.github.io/gameplayqa/) | ACL 2026 |
+| [**Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?**](https://arxiv.org/abs/2612.11940) |   Mind the Floor   | 12/2026 | [code](https://github.com/MonishSoundarRaj/mind-the-floor) | arXiv |
 
 ### Video Dataset Tools
 
