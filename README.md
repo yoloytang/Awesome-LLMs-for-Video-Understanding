@@ -226,6 +226,7 @@ If you find our survey useful for your research, please cite the following paper
 | [**VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding**](https://arxiv.org/abs/2607.14935) | VideoChat3 | 07/2026 | [code](https://github.com/MCG-NJU/VideoChat3) | arXiv |
 | [**OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction**](https://arxiv.org/abs/2610.01762) | OneStreamer | 10/2026 | [code](https://github.com/MCG-NJU/OneStreamer) | arXiv |
 | [**JoyAI-VL-Interaction: Real-Time Vision-Language Interaction Intelligence**](https://arxiv.org/abs/2606.14777) | JoyAI-VL-Interaction | 06/2026 | [code](https://github.com/jd-opensource/JoyAI-VL-Interaction) | arXiv |
+| [**From Surface to Depth: Towards Cognitive Appraisal Reasoning in Multimodal Emotion Understanding**](https://arxiv.org/abs/2610.11918) | CogEmo-MoE | 10/2026 | [project page](https://github.com/MSA-LMC/CogEmo) | ICLR 2027 |
 
 
 ##### LLM as Regressor
