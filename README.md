@@ -493,6 +493,7 @@ If you find our survey useful for your research, please cite the following paper
 ### Video Dataset Tools
 
 - **[Thordata Video Dataset Toolkit](https://github.com/Thordata/video-dataset-toolkit)**: Documentation and planned tooling for loading, validating, documenting, and preparing video datasets, including manifest and metadata workflows.
+- **[Groundset Data Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator)**: Free browser calculator for measuring agreement between human annotators using percent agreement, Cohen's kappa, Fleiss' kappa and Krippendorff's alpha, with CSV/TSV loading, result download and shareable links.
 
 
 ## Contributing
